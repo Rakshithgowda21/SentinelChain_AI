@@ -1,0 +1,11 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+sqlalchemy>=2.0.25
+python-dotenv>=1.0.1
+pydantic>=2.6.0
+qrcode[pil]>=7.4.2
+pillow>=10.2.0
+langgraph>=0.2.0
+langchain-core>=0.2.0
+langchain-google-genai>=1.0.0
+google-genai>=0.3.0

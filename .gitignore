@@ -1,0 +1,8 @@
+.env
+*.db
+*.db-wal
+*.db-shm
+qr_codes/
+__pycache__/
+*.pyc
+keys/*.pem
